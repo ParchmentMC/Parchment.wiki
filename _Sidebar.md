@@ -1,3 +1,4 @@
+<img src="https://parchmentmc.org/assets/img/logo.png" width=100/>
   * [Home](/ParchmentMC/Parchment/wiki/Home)
   * [About/the Team](https://parchmentmc.org/about.html)
   * [Discord](https://parchmentmc.org/discord.html)
