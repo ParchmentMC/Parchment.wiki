@@ -1,4 +1,4 @@
-![ParchmentMC Logo](https://parchmentmc.org/assets/img/logo.png)
+<img src="https://parchmentmc.org/assets/img/logo.png" width=100>
 
  - [Home](/ParchmentMC/Parchment/wiki/Home)
 
