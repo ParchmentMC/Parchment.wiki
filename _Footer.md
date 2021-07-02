@@ -1,0 +1,1 @@
+Copyright (c) 2021 ParchmentMC. Under the CC0 License, unless otherwise noted.
