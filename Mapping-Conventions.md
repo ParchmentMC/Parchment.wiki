@@ -4,5 +4,14 @@ Contributors are directed to follow these conventions when mapping and documenti
 
 > For any errors, corrections, or additions to these conventions, please contact the mapping standards team.
 
-# Work in Progress.
-> Please come back later. Thank you!
+## Parameter Names Conventions
+
+- Parameter names which are assigned directly to fields should be named the same as the field.
+- Copy constructors, `equals` methods, and `compareTo` methods should have their single parameter named as `other`.
+
+## Table of Abbreviations
+
+| Class Name                                                   |    Abbreviation(s)   |
+|:-------------------------------------------------------------|:--------------------:|
+| `net.minecraft.core.BlockPos`                                | `pos`                |
+| `net.minecraft.world.level.block.state.BlockState`           | `state`              |
