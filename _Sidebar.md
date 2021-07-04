@@ -2,6 +2,7 @@
 
   * [Home](/ParchmentMC/Parchment/wiki/Home)
   * [Mapping Conventions](/ParchmentMC/Parchment/wiki/Mapping-Conventions)
+  * [Maven Artifacts](/ParchmentMC/Parchment/wiki/Maven-Artifacts)
   * **Site Links**
     * [About/the Team](https://parchmentmc.org/about.html)
     * [Discord](https://parchmentmc.org/discord.html)
