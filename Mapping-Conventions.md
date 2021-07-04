@@ -15,3 +15,4 @@ Contributors are directed to follow these conventions when mapping and documenti
 |:-------------------------------------------------------------|:--------------------:|
 | `net.minecraft.core.BlockPos`                                | `pos`                |
 | `net.minecraft.world.level.block.state.BlockState`           | `state`              |
+| `com.mojang.serialization.DynamicOps`                        | `ops`                |
