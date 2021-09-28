@@ -4,7 +4,7 @@
   * [Mapping Conventions](/ParchmentMC/Parchment/wiki/Mapping-Conventions)
   * **Site Links**
     * [About/the Team](https://parchmentmc.org/about.html)
-    * [Discord](https://parchmentmc.org/discord.html)
+    * [Discord](https://discord.parchmentmc.org/)
     * [Documentation Index](https://parchmentmc.org/docs/index.html)
     * [Mapping Standards](https://parchmentmc.org/docs/mappings.html)
     * [PR Review Process](https://parchmentmc.org/docs/review.html)
