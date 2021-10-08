@@ -2,6 +2,7 @@
 
   * [Home](/ParchmentMC/Parchment/wiki/Home)
   * [Mapping Conventions](/ParchmentMC/Parchment/wiki/Mapping-Conventions)
+  * [Frequently Asked Questions](/ParchmentMC/Parchment/wiki/Frequently-Asked-Questions)
   * **Site Links**
     * [About/the Team](https://parchmentmc.org/about.html)
     * [Discord](https://discord.parchmentmc.org/)
