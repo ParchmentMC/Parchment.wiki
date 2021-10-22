@@ -17,7 +17,8 @@ When selecting the Parchment mappings version from the version badges above or i
 
 The [**Librarian**][librarian] gradle plugin allows using Parchment mappings in a Minecraft Forge environment. The plugin requires a ForgeGradle version of at least `5.1.20`, and a Gradle version of 7.1.1 or higher.
 
-To use the plugin, add the ParchmentMC repository (`https://maven.parchmentmc.org`) to your buildscript, add a `classpath` dependency on the `org.parchmentmc:librarian:1.+` artifact, and apply the plugin with the ID `org.parchmentmc.librarian.forgegradle`. Once applied, you will now be able to use the `parchment` mappings channel, along with an appropriate version in the form `<parchment version>-<mc version>` (for example, `2021.09.05-1.17.1`).
+To use the plugin, add the ParchmentMC repository (`https://maven.parchmentmc.org`) to your buildscript, add a `classpath` dependency on the `org.parchmentmc:librarian:1.+` artifact, and apply the plugin with the ID `org.parchmentmc.librarian.forgegradle`. 
+Once applied, you will now be able to use the `parchment` mappings channel, along with an appropriate version in the form `<parchment version>-<mc version>` (for example, `2021.09.05-1.17.1`). After changing the mappings, refresh the project through your IDE to regenerate the sources JAR with the documentation and parameters.
 
 For full step-by-step instructions with examples, please see the [relevant documentation][librarian_fg] in the plugin's repository.
 
@@ -35,6 +36,8 @@ mappings loom.layered() {
   parchment("org.parchmentmc.data:parchment-1.17.1:2021.09.05@zip")
 }
 ```
+
+After applying these changes or updating to a new mappings export version, run the `genSources` Gradle task to (re)generate the Minecraft sources JAR with the documentation and parameters. If your IDE fails to auto-detect the sources JAR when browsing Minecraft classes, manually select the JAR file ending with `-sources.jar` when prompted by your IDE.
 
 [1.17-branch]: /ParchmentMC/Parchment/tree/versions/1.17.x
 [exports-info]: https://parchmentmc.org/docs/maven.html#parchment-exports
