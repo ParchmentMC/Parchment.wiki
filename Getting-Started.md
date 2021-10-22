@@ -1,0 +1,44 @@
+## Choosing a version
+
+ParchmentMC provides three categories of exports for Parchment mappings, as detailed on [our site][exports-info]: **release** exports, **nightly** exports, and **bleeding edge** exports. The recommendation is to use release exports, which are represented as dated non-snapshot published artifacts on our Maven repository.
+
+To find the latest version of the release or nightly exports for a particular supported Minecraft version, visit the README file of the branch for that Minecraft version and look at the version badges affixed to the top of the file. For example, Minecraft 1.17 (and all its minor versions) is located at the [`versions/1.17.x`][1.17-branch] branch.
+
+For convenience, the following is a table containing the version badges for the latest versions of the release exports. Note that the latest versions of the release exports for each Minecraft version are likely to coincide as they are regularly published on the same day.
+
+|   Version  | Badge |
+|:----------:|-------|
+| **1.17.x** | ![Latest release version badge for 1.17.x](https://img.shields.io/maven-metadata/v?color=forestgreen&label=release&metadataUrl=https%3A%2F%2Fldtteam.jfrog.io%2Fartifactory%2Fparchmentmc-internal%2Forg%2Fparchmentmc%2Fdata%2Fparchment-1.17.1%2Fmaven-metadata.xml) |
+|   1.16.x   | ![Latest release version badge for 1.16.x](https://img.shields.io/maven-metadata/v?color=forestgreen&label=release&metadataUrl=https%3A%2F%2Fldtteam.jfrog.io%2Fartifactory%2Fparchmentmc-internal%2Forg%2Fparchmentmc%2Fdata%2Fparchment-1.16.5%2Fmaven-metadata.xml) |
+
+When selecting the Parchment mappings version from the version badges above or in the README, please remove the `v` prefix before inserting it into your buildscript.
+
+## ForgeGradle
+
+The [**Librarian**][librarian] gradle plugin allows using Parchment mappings in a Minecraft Forge environment. The plugin requires a ForgeGradle version of at least `5.1.20`, and a Gradle version of 7.1.1 or higher.
+
+To use the plugin, add the ParchmentMC repository (`https://maven.parchmentmc.org`) to your buildscript, add a `classpath` dependency on the `org.parchmentmc:librarian:1.+` artifact, and apply the plugin with the ID `org.parchmentmc.librarian.forgegradle`. Once applied, you will now be able to use the `parchment` mappings channel, along with an appropriate version in the form `<parchment version>-<mc version>` (for example, `2021.09.05-1.17.1`).
+
+For full step-by-step instructions with examples, please see the [relevant documentation][librarian_fg] in the plugin's repository.
+
+> Confused as to why all the parameters are prefixed with `p`? See [the FAQ for details][faq-param-prefix].
+
+## Fabric Loom
+
+[**Fabric Loom**][fabric-loom] provides native support for Parchment mappings as of version 0.9. 
+
+To use Parchment mappings, add the ParchmentMC repository (`https://maven.parchmentmc.org`) to your buildscript, then configure your buildscript to use a `layered` mapping dependency with Parchment mappings and Official mappings, as seen in the following:
+
+```gradle
+mappings loom.layered() {
+  officialMojangMappings()
+  parchment("org.parchmentmc.data:parchment-1.17.1:2021.09.05@zip")
+}
+```
+
+[1.17-branch]: /ParchmentMC/Parchment/tree/versions/1.17.x
+[exports-info]: https://parchmentmc.org/docs/maven.html#parchment-exports
+[librarian]: /ParchmentMC/Librarian
+[faq-param-prefix]: /ParchmentMC/Parchment/wiki/Frequently-Asked-Questions#why-are-my-parameter-names-prefixed-with-p
+[librarian_fg]: /ParchmentMC/Librarian/blob/dev/docs/FORGEGRADLE.md
+[fabric-loom]: /FabricMC/fabric-loom
