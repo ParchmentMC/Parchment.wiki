@@ -13,7 +13,9 @@ For convenience, the following is a table containing the version badges for the 
 |    1.17    | ![Latest release version badge for 1.17.1](https://img.shields.io/maven-metadata/v?color=forestgreen&label=release&metadataUrl=https%3A%2F%2Fldtteam.jfrog.io%2Fartifactory%2Fparchmentmc-internal%2Forg%2Fparchmentmc%2Fdata%2Fparchment-1.17%2Fmaven-metadata.xml) |
 | **1.16.5** | ![Latest release version badge for 1.16.5](https://img.shields.io/maven-metadata/v?color=forestgreen&label=release&metadataUrl=https%3A%2F%2Fldtteam.jfrog.io%2Fartifactory%2Fparchmentmc-internal%2Forg%2Fparchmentmc%2Fdata%2Fparchment-1.16.5%2Fmaven-metadata.xml) |
 
-When selecting the Parchment mappings version from the version badges above or in the README, please remove the `v` prefix before inserting it into your buildscript. It is also important to ensure you are using the right Mojmaps version. The Mojmaps version should always match your current Minecraft version. To see how to do that, please see the relevant sections below depending on your mod loader.
+When selecting the Parchment mappings version from the version badges above or in the README, please remove the `v` prefix before inserting it into your buildscript.
+
+> Note: If you are on Forge and see methods like `m_1234_` or `f_1234_`, this means your Mojmaps version is desynced from your Minecraft version. Make sure your Parchment MC version matches your Minecraft version. If this is not possible, please see [this section][librarian_fg_cross_version_mappings] for a possible solution.
 
 ## ForgeGradle
 
@@ -43,4 +45,5 @@ After applying these changes or updating to a new mappings export version, run t
 [librarian]: /ParchmentMC/Librarian
 [faq-param-prefix]: /ParchmentMC/Parchment/wiki/Frequently-Asked-Questions#why-are-my-parameter-names-prefixed-with-p
 [librarian_fg]: /ParchmentMC/Librarian/blob/dev/docs/FORGEGRADLE.md
+[librarian_fg_cross_version_mappings]: /ParchmentMC/Librarian/blob/dev/docs/FORGEGRADLE.md#cross-version-mappings
 [fabric-loom]: /FabricMC/fabric-loom
