@@ -15,7 +15,7 @@ For convenience, the following is a table containing the version badges for the 
 
 When selecting the Parchment mappings version from the version badges above or in the README, please remove the `v` prefix before inserting it into your buildscript.
 
-> If you are using Librarian on Forge and see unmapped names such as `m_1234_` or `f_1234_`, your Mojmaps version differs from your environment's Minecraft version. Check that your Parchment MC version matches your Minecraft version. Alternatively, the section on [cross version mappings in Librarian's documentation][librarian_fg_cross_version_mappings] may provide another possible solution.
+> If you are using Librarian on Forge and see unmapped names such as `m_1234_` or `f_1234_`, your Parchment mappings' Minecraft version differs from your environment's actual Minecraft version, and needs to be corrected to match. Alternatively, the section on [cross version mappings in Librarian's documentation][librarian_fg_cross_version_mappings] shows a solution for using mappings built for one Minecraft version on other Minecraft versions.
 
 ## ForgeGradle
 
