@@ -21,11 +21,35 @@ When selecting the Parchment mappings version from the version badges above or i
 
 ## ForgeGradle
 
-The [**Librarian**][librarian] gradle plugin allows using Parchment mappings in a Minecraft Forge environment. The plugin requires a ForgeGradle version of at least `5.1.20`, and a Gradle version of 7.1.1 or higher.
+The [**Librarian**][librarian] gradle plugin allows using Parchment mappings in a Minecraft Forge development environment. 
+The plugin requires a ForgeGradle version of at least `5.1.20`, and a Gradle version of 7.1.1 or higher.
 
-For full step-by-step instructions with examples for how to apply the Librarian plugin and configure Parchment mappings, please see the [relevant documentation][librarian_fg] in the plugin's repository.
+For full step-by-step instructions with examples for how to apply the Librarian plugin and configure Parchment mappings. 
+Please see the [relevant documentation][librarian_fg] in the plugin's repository.
+
+In case you're looking for a short explaination on librarian parchment versioning strings see the below explaination:
+
+### For using Parchment on the same general version of Minecraft:
+```
+General Format: YYYY.MM.DD-MCVersion
+Examples:
+  - 2021.12.12-1.17.1
+  - 2022.08.07-1.18.2
+  - 2022.08.14-1.19.2
+```
+
+### For using Parchment on a newer version with older mappings:
+```
+General Format: OldMCVersion-YYYY.MM.DD-NewMCVersion
+Examples:
+  - 1.17.1-2021.12.12-1.18
+  - 1.18.2-2022.08.07-1.19
+  - 1.19.2-2022.08.14-1.20
+```
 
 > Confused as to why all the parameters are prefixed with `p`? See [the FAQ for details][faq-param-prefix].
+
+
 
 ## Fabric Loom
 
