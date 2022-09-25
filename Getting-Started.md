@@ -65,9 +65,12 @@ repositories {
   }
 }
 
-mappings loom.layered() {
-  officialMojangMappings()
-  parchment("org.parchmentmc.data:parchment-1.17.1:2021.09.05@zip")
+dependencies {
+  // ...
+  mappings loom.layered() {
+    officialMojangMappings()
+    parchment("org.parchmentmc.data:parchment-1.17.1:2021.09.05@zip")
+  }
 }
 ```
 
