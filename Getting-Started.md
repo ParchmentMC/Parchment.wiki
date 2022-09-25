@@ -58,6 +58,13 @@ Examples:
 To use Parchment mappings, add the ParchmentMC repository (`https://maven.parchmentmc.org`) to your buildscript, then configure your buildscript to use a `layered` mapping dependency with Parchment mappings and Official mappings, as seen in the following:
 
 ```gradle
+repositories {
+  maven {
+    name = 'ParchmentMC'
+    url = 'https://maven.parchmentmc.org'
+  }
+}
+
 mappings loom.layered() {
   officialMojangMappings()
   parchment("org.parchmentmc.data:parchment-1.17.1:2021.09.05@zip")
